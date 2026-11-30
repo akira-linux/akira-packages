@@ -1,7 +1,7 @@
 # Template file for 'portproton'
 pkgname=portproton
 version=1.7.5
-revision=1
+revision=2
 archs="x86_64"
 wrksrc="portproton-${version}"
 hostmakedepends="libarchive librsvg-utils"
