@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-TEMPLATE="$(dirname "$0")/template"
+TEMPLATE="$(realpath "$(dirname "$0")/template")"
 [[ -f ${TEMPLATE} ]] || { echo "ERROR: template not found" >&2; exit 1; }
 
 CURRENT=$(grep '^version=' "${TEMPLATE}" | cut -d= -f2)
@@ -74,11 +74,11 @@ fi
 echo "Latest version: ${LATEST}"
 
 if [[ ${LATEST} == "${CURRENT}" ]]; then
-    echo "chatgpt-desktop-bin: ${CURRENT} — already up to date"
+    echo "chatgpt-desktop: ${CURRENT} — already up to date"
     exit 0
 fi
 
-echo "chatgpt-desktop-bin: ${CURRENT} → ${LATEST}"
+echo "chatgpt-desktop: ${CURRENT} → ${LATEST}"
 
 CHECKSUM=$(sha256sum chatgpt.deb | cut -d' ' -f1)
 [[ ${CHECKSUM} =~ ^[0-9a-f]{64}$ ]] || { echo "ERROR: invalid checksum" >&2; exit 1; }
