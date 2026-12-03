@@ -1,6 +1,6 @@
 # Template file for 'faugus-launcher'
 pkgname=faugus-launcher
-version=2.5.7
+version=2.6.1
 revision=1
 archs="x86_64"
 wrksrc="faugus-launcher-${version}"
@@ -17,7 +17,7 @@ maintainer="Akira Linux <dev@akiralinux.org>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/Faugus/faugus-launcher"
 distfiles="https://github.com/Faugus/faugus-launcher/archive/refs/tags/${version}.tar.gz"
-checksum=7fda460d6756102d2ce3fd54ad527174d437464449c30c732e0242120769a569
+checksum=623b840de8a2f65311ef4b44df05d3db89242df03952197ac655c18181c8ad53
 
 do_build() {
     meson setup builddir --prefix=/usr --buildtype=release
