@@ -1,6 +1,6 @@
 # Template file for 'tlottie'
 pkgname=tlottie
-version=1.0.6
+version=1.0.7
 revision=1
 archs="x86_64"
 wrksrc="tlottie-${version}"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="MIT"
 homepage="https://github.com/dkaraush/tlottie"
 distfiles="https://github.com/dkaraush/tlottie/archive/refs/tags/v${version}.tar.gz"
-checksum=a85dd1a8f62ca85248af380d5eee6f32e84b29c45134615b23355207ccb90359
+checksum=69e440672251a25bf92e7bd0cd4c90fb5bbf338f8dd36e17d4e022609086d936
 
 do_build() {
     cargo rustc --release --features c-api --lib --crate-type staticlib

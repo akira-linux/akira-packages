@@ -1,6 +1,6 @@
 # Template file for 'happ'
 pkgname=happ
-version=4.7.2
+version=4.8.14
 revision=1
 archs="x86_64"
 wrksrc="happ-${version}"
@@ -10,7 +10,7 @@ maintainer="Artem Kabanov <oloreas@gmail.com>"
 license="custom:Freeware"
 homepage="https://happ.su"
 distfiles="https://github.com/Happ-proxy/happ-desktop/releases/download/${version}/Happ.linux.x64.deb"
-checksum=85140f2ca07df0ba25d02d482a48f6523750931c47fc24ba3be6dc9702b929f4
+checksum=b31d9a213331b70d7d1a573e3f041daca68ba058cde5e88b247a79f4455cff9c
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
