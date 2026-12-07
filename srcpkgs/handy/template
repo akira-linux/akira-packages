@@ -1,6 +1,6 @@
 # Template file for 'handy'
 pkgname=handy
-version=0.10.0
+version=0.10.3
 revision=1
 archs="x86_64"
 wrksrc="handy-${version}"
@@ -9,7 +9,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/cjpais/Handy"
 distfiles="https://github.com/cjpais/Handy/releases/download/v${version}/Handy_${version}_amd64.deb"
-checksum=cd91f0eb445a1b20a0ed7391a77cb1174d1e5c83d1696491e1228d13e2364684
+checksum=13e50de3a4dd43b91742659d332f3797bf365169444826bc7c0e7fc192c3550e
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
