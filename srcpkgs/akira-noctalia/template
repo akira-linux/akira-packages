@@ -1,8 +1,8 @@
 # Template file for 'akira-noctalia'
 pkgname=akira-noctalia
-version=5.6.0
-revision=2
-_tag=5.6.0
+version=5.7.0
+revision=1
+_tag=5.7.0
 wrksrc="noctalia-${_tag}"
 build_style=meson
 hostmakedepends="pkg-config scdoc cmake"
@@ -18,7 +18,7 @@ maintainer="Akira Linux team <https://akiralinux.org>"
 license="MIT"
 homepage="https://github.com/noctalia-dev/noctalia"
 distfiles="https://github.com/noctalia-dev/noctalia/archive/refs/tags/v${_tag}.tar.gz"
-checksum=c2f0fcc30bae289ecc39ab495ae68120c5882902371cde14f4f08b8bf14210a1
+checksum=994d8c33051bc7abac63196e308ea668210d87cf41d7f4bbc408d5d371e37457
 
 post_install() {
     vlicense LICENSE
