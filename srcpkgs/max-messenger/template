@@ -1,6 +1,6 @@
 # Template file for 'max-messenger'
 pkgname=max-messenger
-version=26.42.0
+version=26.44.1
 revision=1
 archs="x86_64"
 wrksrc="max-${version}"
@@ -9,8 +9,8 @@ short_desc="MAX messenger for Linux"
 maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="custom:MAX"
 homepage="https://max.ru/"
-distfiles="https://download.max.ru/linux/deb/pool/main/m/max/MAX-26.42.0.84483.deb"
-checksum=b62182541c63e68e763fde49af4825b7946d182f95a219051b4bd07310d98c4e
+distfiles="https://download.max.ru/linux/deb/pool/main/m/max/MAX-26.44.1.85905.deb"
+checksum=911fd4a52571df0eb0e191f1edf3a402c12f54f4344343182b43e399edbb32c2
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
