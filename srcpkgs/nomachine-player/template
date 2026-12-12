@@ -1,6 +1,6 @@
 # Template file for 'nomachine-player'
 pkgname=nomachine-player
-version=10.2.3
+version=10.3.10
 revision=1
 _pkgrel=1
 _artifact=nomachine-personal-edition
@@ -12,7 +12,7 @@ maintainer="Artem Kabanov <oloreas@gmail.com>"
 license="custom:Proprietary"
 homepage="https://www.nomachine.com/"
 distfiles="https://download.nomachine.com/download/${version%.*}/Linux/${_artifact}_${version}_${_pkgrel}_x86_64.tar.gz"
-checksum=7301c21bc4a074e8c264f35dddcd56162f9ed174552410a2e934e7d95f229b8e
+checksum=2f14fb0d47afdedecb00629c9a0ac049e0e0801e2d730f205c5c5c15fbb2f542
 repository=nonfree
 restricted=yes
 nopie=yes
@@ -28,7 +28,7 @@ noshlibprovides=yes
 case "$XBPS_TARGET_MACHINE" in
 aarch64*)
 	distfiles="https://download.nomachine.com/download/${version%.*}/Arm/${_artifact}_${version}_${_pkgrel}_aarch64.tar.gz"
-	checksum=46fc7cef167ea55481ee768c0fe01789093a8180e2f306683ed46e4a88a88691
+	checksum=08c8933d0d7fb802a77b9db98e9ab6f30239da5a403ea638891355b8532a2624
 	;;
 esac
 
