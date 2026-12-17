@@ -1,6 +1,6 @@
 # Template file for 'chatgpt-desktop'
 pkgname=chatgpt-desktop
-version=26.1120.50957
+version=26.1204.51411
 revision=1
 archs="x86_64"
 wrksrc="chatgpt-${version}"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="custom:OpenAI-Proprietary"
 homepage="https://chatgpt.com/download"
 distfiles="https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/chatgpt_amd64.deb>chatgpt_${version}_amd64.deb"
-checksum=e8ab38df96d6070fd5d4582a606490637728243bb529e9edae19b3f0a6e664d2
+checksum=cdff488cc528d4ddcf74356d5a809ddd139e8e8d8b7f4cce3e309a439c553871
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes

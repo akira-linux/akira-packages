@@ -1,7 +1,7 @@
 # Template file for 'claude-desktop'
 pkgname=claude-desktop
-version=6.28899.6
-_release=3.3.21
+version=18.35363.2
+_release=3.3.23
 revision=1
 archs="x86_64"
 wrksrc="claude-desktop-${version}"
@@ -11,8 +11,8 @@ short_desc="Claude Desktop native Linux client for Claude AI"
 maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="custom:Anthropic-TOS"
 homepage="https://github.com/aaddrick/claude-desktop-debian"
-distfiles="https://github.com/aaddrick/claude-desktop-debian/releases/download/v3.3.21%2Bclaude6.28899.6/claude-desktop-unofficial-6.28899.6-3.3.21-amd64.AppImage"
-checksum=23384bb7b6257c8112cbcbc8e33231a3aa04e651ec940deb6d886726b4e8f7af
+distfiles="https://github.com/aaddrick/claude-desktop-debian/releases/download/v3.3.23%2Bclaude18.35363.2/claude-desktop-unofficial-18.35363.2-3.3.23-amd64.AppImage"
+checksum=42409584a501ca32433cf7109de9904af3e4d545d96868e51c7be9cd44b326a4
 nostrip=yes
 noshlibs=yes
 
