@@ -1,6 +1,6 @@
 # Template file for 'zapret2'
 pkgname=zapret2
-version=1.0.6
+version=1.0.9
 revision=1
 build_style=gnu-makefile
 makedepends="LuaJIT-devel libcap-devel zlib-devel libnetfilter_queue-devel"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="MIT"
 homepage="https://github.com/bol-van/zapret2"
 distfiles="https://github.com/bol-van/zapret2/archive/refs/tags/v${version}.tar.gz"
-checksum=9430a0904e1adb4aa1122f5d2ed84c4cdf0bda7d0fdd14869bdb178e300ca967
+checksum=bcd7788845f26566a011f8b900bf5d4344229ceb07e15381342868df278c366f
 
 do_prepare() {
     cd ipset
