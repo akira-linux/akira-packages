@@ -1,6 +1,6 @@
 # Template file for 'zotero'
 pkgname=zotero
-version=10.0.7
+version=11.0
 revision=1
 archs="x86_64"
 wrksrc="Zotero_linux-x86_64"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="AGPL-3.0-or-later"
 homepage="https://www.zotero.org/download"
 distfiles="https://download.zotero.org/client/release/${version}/Zotero-${version}_linux-x86_64.tar.xz"
-checksum=ddf43b50413f00ea9ba863c7913a4f1350288c1e81b45c2aaf192227b67d9549
+checksum=b701b3a1c2350098211724a87dc39dcb15e37046ae818b5ff7010d7b545407ba
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes

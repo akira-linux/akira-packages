@@ -1,6 +1,6 @@
 # Template file for 'jqp'
 pkgname=jqp
-version=0.8.0
+version=0.9.0
 revision=1
 archs="x86_64"
 wrksrc="jqp-${version}"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="MIT"
 homepage="https://github.com/noahgorstein/jqp"
 distfiles="https://github.com/noahgorstein/jqp/releases/download/v${version}/jqp_Linux_x86_64.tar.gz"
-checksum=66b2a100ff114a8bbe45a8e6052269fb2f4c61de4edd5ea57b763bf2ec7c6593
+checksum=6ce0b02ed9e885b418c153bb53a2ca7c080872374f31100f71198d1d8caa0e2c
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
