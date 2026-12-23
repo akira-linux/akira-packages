@@ -1,6 +1,6 @@
 # Template file for 'obsidian'
 pkgname=obsidian
-version=1.15.1
+version=1.16.2
 revision=1
 archs="x86_64"
 wrksrc="obsidian-${version}"
@@ -13,7 +13,7 @@ license="custom:Obsidian-EULA"
 homepage="https://obsidian.md"
 changelog="https://obsidian.md/changelog"
 distfiles="https://github.com/obsidianmd/obsidian-releases/releases/download/v${version}/Obsidian-${version}.AppImage>obsidian-${version}.AppImage"
-checksum=515ff49bb263d08841069adc46002dae94562e5041fb7762b3a1dcb7be10a51a
+checksum=f864abc0c82497b1487ba764f1b5332beb1673cd37ceb76c948f4d71fc73b8b5
 nostrip=yes
 noshlibs=yes
 

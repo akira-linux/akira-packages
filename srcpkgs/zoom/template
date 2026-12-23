@@ -1,7 +1,7 @@
 # Template file for 'zoom'
 pkgname=zoom
-version=7.2.5
-_build=6661
+version=7.3.0
+_build=7663
 revision=1
 archs="x86_64"
 wrksrc="zoom-${version}"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="custom:Zoom"
 homepage="https://zoom.us/"
 distfiles="https://cdn.zoom.us/prod/${version}.${_build}/zoom_x86_64.pkg.tar.xz"
-checksum=9da37f66f98bb765723c2cf33e27f1ec51aa861f706a54ceccb78fef3414825c
+checksum=de365f7585f2f5b03a333d82f170ffaaf9e75a69793fd607cc20d355ea051710
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
